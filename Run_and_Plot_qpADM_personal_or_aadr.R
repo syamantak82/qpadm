@@ -17,16 +17,16 @@
         DATA_MODE      <- "PERSONAL"
         
         # Define prefixes for both possible data streams
-        PERSONAL_PREFIX <- "Syamantak_classic_merged"
+        PERSONAL_PREFIX <- "Abhijit_classic_merged"
         AADR_PREFIX     <- "aadr_v62.0_1240K_public" # Change this to match your exact AADR file triad prefix
         
         # Target Population Sample Selection
         #   - If PERSONAL: e.g., "Syamantak"
         #   - If AADR: e.g., "S_Bengali-1.DG" or a pooled group name like "Bengali.DG"
-        target_pop     <- "Syamantak"
+        target_pop     <- "Abhijit"
         
         # ENGINE RUN MODE: "STANDARD" for a fixed model or "ROTATION" for automated multi-model discovery
-        EXECUTION_MODE <- "ROTATION"
+        EXECUTION_MODE <- "STANDARD"
         
         # FEASIBILITY USER FILTER CONSTRAINTS (Applies to ROTATION mode)
         MIN_SOURCES       <- 3
@@ -76,16 +76,20 @@
         # STEP 2: COHORT CONFIGURATION PANELS
         # ==============================================================================
         # V62
-        source_pops   <- c("Iran_ShahrISokhta_BA2.AG", "Russia_LBA_Srubnaya_Alakul.SG", "ONG.SG", "Iran_TepeHissar_C.AG") #Distal
-        # source_pops   <- c("Pakistan_Barikot_IA.AG", "ONG.SG","Han.DG", "England_Medieval_Jewish.SG") #Proximal
-        # source_pops   <- c("Bengali.DG", "Spanish.DG") #Modern
+        # source_pops   <- c("Iran_ShahrISokhta_BA2.AG", "Russia_LBA_Srubnaya_Alakul.SG", "ONG.SG", "Iran_TepeHissar_C.AG") #Distal
+        # source_pops   <- c("Iran_ShahrISokhta_BA2.AG", "Russia_LBA_Srubnaya_Alakul.SG", "ONG.SG")#, "Morocco_Iberomaurusian.AG") #Distal
+        source_pops   <- c("Pakistan_Barikot_IA.AG", "ONG.SG", "Spain_Islamic.AG") #Proximal
+        # source_pops   <- c("India_RoopkundA.AG", "Spain_Islamic.AG") #Proximal
+        # source_pops   <- c("Yadava.DG", "Portugal_Conimbriga_Roman.SG", "Burmese.DG") #Modern
         outgroup_pops <- c("Mbuti.DG", "Russia_MA1_UP.SG", "Russia_Kostenki14_UP.SG", "Karitiana.DG", "Papuan.DG",
-                           "Russia_UstIshim_IUP.DG", "Ami.DG", "Dai.DG", "Italy_Epigravettian.SG",
-                           "Iran_GanjDareh_N.AG", "Georgia_Kotias_Mesolithic.SG", "Turkey_Central_Boncuklu_PPN.AG")
+                           "Ami.DG", "Dai.DG", "Iran_GanjDareh_N.AG", "Georgia_Kotias_Mesolithic.SG", "Turkey_Central_Boncuklu_PPN.AG", "Turkey_Marmara_Barcin_N.AG")
         
         right_fix       <- c("Mbuti.DG", "Russia_Kostenki14_UP.SG", "Karitiana.DG", "Papuan.DG", "Russia_UstIshim_IUP.DG")
-        left_right_pool <- c("Iran_ShahrISokhta_BA2.AG", "Russia_LBA_Srubnaya_Alakul.SG", "ONG.SG",
-                             "Han.DG", "Iran_GanjDareh_N.AG", "Georgia_Kotias_Mesolithic.SG")
+        left_right_pool <- c("Iran_ShahrISokhta_BA2.AG", "Russia_LBA_Srubnaya_Alakul.SG", "ONG.SG", "Han.DG", "Iran_GanjDareh_N.AG", "Georgia_Kotias_Mesolithic.SG", "BedouinA.DG")
+        # left_right_pool <- c("Iran_ShahrISokhta_BA2.AG", "Russia_LBA_Srubnaya_Alakul.SG", "ONG.SG", "Iran_GanjDareh_N.AG",
+        #                      "Georgia_Kotias_Mesolithic.SG", "Spain_Islamic.AG", "Israel_Natufian.AG", "Jordan_PPNB.AG")
+        # left_right_pool <- c("Spain_IA.AG", "CanaryIslands_Guanche.SG", "Germany_Medieval_Jewish.AG", "England_Medieval_Jewish.SG", "Iran_GanjDareh_N.AG", "Georgia_Kotias_Mesolithic.SG", 
+        # "Portugal_Conimbriga_Roman.SG","Spain_Islamic.AG")
         
         # V66
         # source_pops   <- c("Iran_ShahriSokhta_BA2-2.AG", "Russia_Andronovo.SG", "ONG.SG", "China_Lahu.DG")

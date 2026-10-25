@@ -6,31 +6,31 @@
 setwd('/Users/syamantaksengupta/DocumentsSyamantaksMacBookPro14/DNAResearch/Admixtool_Stats_Projects/Genotype_Data/')
 
 # Hardcode your exact 23andMe/Ancestry raw data text file name here
-input_file <- "Syamantak_23andMe.txt"
+input_file <- "AVIJIT_SEN_Enhanced_Claude_23andme_format.txt"
 
 # 1 for HO, 2 for 1240K
 dataset_choice <- "2"
 
 # File Details for the input 23andMe/Ancestry TXT file
-sex_code       <- "2"         # "1"=male, "2"=female, "0"=unknown
-individual_id  <- "Syamantak"  # Display label for the .ind/.fam files
+sex_code       <- "1"         # "1"=male, "2"=female, "0"=unknown
+individual_id  <- "Abhijit"  # Display label for the .ind/.fam files
 
 # Output configuration
-output_base    <- "Syamantak_classic"
+output_base    <- "Abhijit_classic"
 
 # ==============================================================================
 # STEP 1: INITIALIZE ENVIRONMENT AND PARAMETERS
 # ==============================================================================
-dataset_name <- if (dataset_choice == "1") "HO" else "1240K"
+# dataset_name <- if (dataset_choice == "1") "HO" else "1240K"
+# 
+# 
+# geno1_path <- paste0("aadr_v62.0_", dataset_name, "_public.geno")
+# snp1_path  <- paste0("aadr_v62.0_", dataset_name, "_public.snp")
+# ind1_path  <- paste0("aadr_v62.0_", dataset_name, "_public.ind")
 
-
-geno1_path <- paste0("aadr_v62.0_", dataset_name, "_public.geno")
-snp1_path  <- paste0("aadr_v62.0_", dataset_name, "_public.snp")
-ind1_path  <- paste0("aadr_v62.0_", dataset_name, "_public.ind")
-
-# geno1_path <- paste0("v66.2M_compatibility.aadr.PUB.pack", ".geno")
-# snp1_path  <- paste0("v66.2M_compatibility.aadr.PUB.pack", ".snp")
-# ind1_path  <- paste0("v66.2M_compatibility.aadr.PUB.pack", ".ind")
+geno1_path <- paste0("v66.2M_compatibility.aadr.PUB.pack", ".geno")
+snp1_path  <- paste0("v66.2M_compatibility.aadr.PUB.pack", ".snp")
+ind1_path  <- paste0("v66.2M_compatibility.aadr.PUB.pack", ".ind")
 
 # Ensure the hardcoded file exists before proceeding
 if (!file.exists(input_file)) {
